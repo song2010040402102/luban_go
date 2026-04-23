@@ -1,0 +1,8 @@
+<module name="level">
+    <bean name="LevelInfo" comment="等级">
+        <var name="level" type="int" comment="等级"/>
+        <var name="exp" type="int" comment="所需经验"/>
+    </bean>
+
+    <table name="TbLevel" value="LevelInfo" input="level/level.xlsx" comment="等级表"/>
+</module>

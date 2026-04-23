@@ -1,0 +1,15 @@
+<module name="item">
+    <enum name="EItemType" comment="道具类型">
+        <var name="GOLD" alias="金币" value="1"/>
+        <var name="GENERAL" alias="武将" value="2"/>
+        <var name="EXP" alias="经验" value="3"/>
+    </enum>
+
+    <bean name="Item" comment="道具">
+        <var name="id" type="int" comment="道具id"/>
+        <var name="name" type="string" comment="道具名称"/>
+        <var name="type" type="EItemType" comment="道具类型"/>
+    </bean>
+
+    <table name="TbItem" value="Item" input="item/item.xlsx" comment="道具表"/>
+</module>
